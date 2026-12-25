@@ -1,4 +1,4 @@
-# 🤖 Mimo – Interactive Digital Pet
+# Mimo – Interactive Digital Pet
 
 Mimo is an interactive desktop digital pet developed using the ESP32 DevKit V1. It combines embedded systems, electronics, programming, and wireless connectivity to create a companion that responds to user interactions.
 
